@@ -1,0 +1,27 @@
+# Compiled C extension
+*.so
+*.pyd
+build/
+dist/
+*.egg-info/
+
+# Compiled Python
+__pycache__/
+*.pyc
+*.pyo
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# macOS
+.DS_Store
+
+# Archives
+*.tar.gz
+*.zip
+
+# Old/temp files
+old_*.c
+old_*.py
